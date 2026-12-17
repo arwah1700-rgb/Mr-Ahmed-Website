@@ -1,0 +1,595 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>الأستاذ أحمد المؤذن | مدرس اللغة العربية</title>
+
+    <meta name="description" content="الأستاذ أحمد المؤذن، مدرس اللغة العربية لجميع المراحل الدراسية.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h2>الأستاذ أحمد المؤذن</h2>
+
+            <ul>
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#about">عن المستر</a></li>
+                <li><a href="#stages">المراحل الدراسية</a></li>
+                <li><a href="#booking">احجز حصتك</a></li>
+                <li><a href="#level-test">اختبار المستوى</a></li>
+                <li><a href="#services">مميزاتنا</a></li>
+                <li><a href="#faq">الأسئلة الشائعة</a></li>
+                <li><a href="#reviews">آراء الطلاب</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="welcome">مرحبًا بكم في عالم اللغة العربية</span>
+
+            <h1>الأستاذ أحمد المؤذن</h1>
+
+            <h3>مدرس اللغة العربية</h3>
+
+            <p>
+                رحلة تعليمية ممتعة تبدأ بالفهم،
+                وتصل بك إلى التفوق والتميز.
+                مع شرح مبسط ومتابعة مستمرة.
+            </p>
+
+            <a href="#stages" class="btn">
+                اكتشف المراحل الدراسية
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="./images/WhatsApp Image 2026-12-16 at 12.03.48 AM.jpeg"
+                alt="الأستاذ أحمد المؤذن"
+            >
+        </div>
+
+    </section>
+
+
+    <section id="about">
+
+        <div class="section-heading">
+            <span>تعرف علينا</span>
+            <h2>عن الأستاذ أحمد</h2>
+        </div>
+
+        <p class="about-text">
+            نؤمن أن تعلم اللغة العربية يبدأ بالفهم الصحيح،
+            لذلك نحرص على تقديم شرح مبسط ومنظم،
+            يساعد الطلاب على فهم القواعد والتدريب عليها
+            وتحقيق أفضل النتائج.
+        </p>
+
+    </section>
+
+
+    <section id="stages">
+
+        <div class="section-heading">
+            <span>رحلتك التعليمية</span>
+            <h2>المراحل الدراسية</h2>
+        </div>
+
+        <div class="stages-container">
+
+            <div class="stage-card">
+                <div class="card-number">01</div>
+                <h3>المرحلة الابتدائية</h3>
+                <p>
+                    تأسيس قوي في اللغة العربية
+                    وتنمية مهارات القراءة والكتابة.
+                </p>
+            </div>
+
+            <div class="stage-card">
+                <div class="card-number">02</div>
+                <h3>المرحلة الإعدادية</h3>
+                <p>
+                    فهم القواعد والتدريب على
+                    الأسئلة والاستعداد للامتحانات.
+                </p>
+            </div>
+
+            <div class="stage-card">
+                <div class="card-number">03</div>
+                <h3>المرحلة الثانوية</h3>
+                <p>
+                    شرح وتدريب يساعد الطلاب
+                    على الاستعداد الجيد للامتحانات.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section id="booking">
+
+        <div class="section-heading">
+            <span>ابدأ رحلتك التعليمية</span>
+            <h2>احجز حصتك الآن</h2>
+            <p>املأ البيانات التالية وسنتلقى طلب الحجز عبر واتساب.</p>
+        </div>
+
+        <form id="booking-form">
+
+            <div class="form-group">
+                <label for="student-name">اسم الطالب</label>
+                <input
+                    type="text"
+                    id="student-name"
+                    name="studentName"
+                    placeholder="اكتب اسم الطالب"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="student-stage">المرحلة الدراسية</label>
+                <select id="student-stage" name="stage" required>
+                    <option value="">اختر المرحلة</option>
+                    <option value="ابتدائية">ابتدائية</option>
+                    <option value="إعدادية">إعدادية</option>
+                    <option value="ثانوية">ثانوية</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="student-grade">الصف الدراسي</label>
+                <select id="student-grade" name="grade" required>
+                    <option value="">اختر الصف</option>
+                    <option value="الأول الابتدائي">الأول الابتدائي</option>
+                    <option value="الثاني الابتدائي">الثاني الابتدائي</option>
+                    <option value="الثالث الابتدائي">الثالث الابتدائي</option>
+                    <option value="الرابع الابتدائي">الرابع الابتدائي</option>
+                    <option value="الخامس الابتدائي">الخامس الابتدائي</option>
+                    <option value="السادس الابتدائي">السادس الابتدائي</option>
+                    <option value="الأول الإعدادي">الأول الإعدادي</option>
+                    <option value="الثاني الإعدادي">الثاني الإعدادي</option>
+                    <option value="الثالث الإعدادي">الثالث الإعدادي</option>
+                    <option value="الأول الثانوي">الأول الثانوي</option>
+                    <option value="الثاني الثانوي">الثاني الثانوي</option>
+                    <option value="الثالث الثانوي">الثالث الثانوي</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="lesson-type">نوع الحصة</label>
+                <select id="lesson-type" name="lessonType" required>
+                    <option value="">اختر نوع الحصة</option>
+                    <option value="حضوري">حضوري</option>
+                    <option value="أونلاين">أونلاين</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="guardian-phone">رقم هاتف ولي الأمر</label>
+                <input
+                    type="tel"
+                    id="guardian-phone"
+                    name="guardianPhone"
+                    placeholder="رقم هاتف ولي الأمر"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="booking-notes">ملاحظات إضافية (اختياري)</label>
+                <textarea
+                    id="booking-notes"
+                    name="notes"
+                    placeholder="اكتب أي استفسار أو ملاحظة"
+                    rows="4"
+                ></textarea>
+            </div>
+
+            <button type="submit" class="btn">
+                إرسال طلب الحجز عبر واتساب
+            </button>
+
+            <p id="booking-message" aria-live="polite"></p>
+
+        </form>
+
+    </section>
+
+
+    <section id="level-test">
+
+        <div class="section-heading">
+            <span>اختبر معلوماتك</span>
+            <h2>اختبار تحديد المستوى</h2>
+            <p>
+                أجب عن الأسئلة التالية لمعرفة مستواك في أساسيات اللغة العربية.
+            </p>
+        </div>
+
+        <form id="quiz-form">
+
+            <div class="quiz-question">
+                <h3>1. ما نوع كلمة "مدرسة"؟</h3>
+
+                <label>
+                    <input type="radio" name="q1" value="a" required>
+                    فعل
+                </label>
+
+                <label>
+                    <input type="radio" name="q1" value="b">
+                    اسم
+                </label>
+
+                <label>
+                    <input type="radio" name="q1" value="c">
+                    حرف
+                </label>
+            </div>
+
+
+            <div class="quiz-question">
+                <h3>2. ما الفاعل في جملة "قرأ الطالب الدرس"؟</h3>
+
+                <label>
+                    <input type="radio" name="q2" value="a" required>
+                    قرأ
+                </label>
+
+                <label>
+                    <input type="radio" name="q2" value="b">
+                    الطالب
+                </label>
+
+                <label>
+                    <input type="radio" name="q2" value="c">
+                    الدرس
+                </label>
+            </div>
+
+
+            <div class="quiz-question">
+                <h3>3. أي الكلمات التالية فعل مضارع؟</h3>
+
+                <label>
+                    <input type="radio" name="q3" value="a" required>
+                    كتب
+                </label>
+
+                <label>
+                    <input type="radio" name="q3" value="b">
+                    اكتب
+                </label>
+
+                <label>
+                    <input type="radio" name="q3" value="c">
+                    يكتب
+                </label>
+            </div>
+
+
+            <div class="quiz-question">
+                <h3>4. ما علامة رفع المبتدأ المفرد؟</h3>
+
+                <label>
+                    <input type="radio" name="q4" value="a" required>
+                    الضمة
+                </label>
+
+                <label>
+                    <input type="radio" name="q4" value="b">
+                    الفتحة
+                </label>
+
+                <label>
+                    <input type="radio" name="q4" value="c">
+                    الكسرة
+                </label>
+            </div>
+
+
+            <div class="quiz-question">
+                <h3>5. ما نوع الأسلوب في جملة "لا تهمل واجبك"؟</h3>
+
+                <label>
+                    <input type="radio" name="q5" value="a" required>
+                    استفهام
+                </label>
+
+                <label>
+                    <input type="radio" name="q5" value="b">
+                    نهي
+                </label>
+
+                <label>
+                    <input type="radio" name="q5" value="c">
+                    تعجب
+                </label>
+            </div>
+
+
+            <div class="quiz-question">
+                <h3>6. ما جمع كلمة "كتاب"؟</h3>
+
+                <label>
+                    <input type="radio" name="q6" value="a" required>
+                    كاتبات
+                </label>
+
+                <label>
+                    <input type="radio" name="q6" value="b">
+                    كُتُب
+                </label>
+
+                <label>
+                    <input type="radio" name="q6" value="c">
+                    كاتبون
+                </label>
+            </div>
+
+
+            <div class="quiz-question">
+                <h3>7. ما المفعول به في جملة "شاهد الطفل الفيلم"؟</h3>
+
+                <label>
+                    <input type="radio" name="q7" value="a" required>
+                    شاهد
+                </label>
+
+                <label>
+                    <input type="radio" name="q7" value="b">
+                    الطفل
+                </label>
+
+                <label>
+                    <input type="radio" name="q7" value="c">
+                    الفيلم
+                </label>
+            </div>
+
+
+            <div class="quiz-question">
+                <h3>8. أي الكلمات التالية تحتوي على همزة قطع؟</h3>
+
+                <label>
+                    <input type="radio" name="q8" value="a" required>
+                    أحمد
+                </label>
+
+                <label>
+                    <input type="radio" name="q8" value="b">
+                    ابن
+                </label>
+
+                <label>
+                    <input type="radio" name="q8" value="c">
+                    اسم
+                </label>
+            </div>
+
+
+            <button type="submit" class="btn">
+                تصحيح الاختبار وإظهار النتيجة
+            </button>
+
+        </form>
+
+        <div id="quiz-result" aria-live="polite"></div>
+
+    </section>
+
+
+    <section id="services">
+
+        <div class="section-heading">
+            <span>ماذا نقدم؟</span>
+            <h2>مميزات الدراسة معنا</h2>
+        </div>
+
+        <div class="services-container">
+
+            <div class="service-card">
+                <h3>شرح مبسط</h3>
+                <p>
+                    توصيل المعلومة بطريقة واضحة
+                    وسهلة الفهم.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <h3>تدريبات واختبارات</h3>
+                <p>
+                    تدريبات متنوعة لقياس مستوى
+                    الفهم والاستيعاب.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <h3>متابعة مستمرة</h3>
+                <p>
+                    متابعة مستوى الطلاب
+                    وتقييم تقدمهم.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <h3>حصص أونلاين</h3>
+                <p>
+                    إمكانية الدراسة عن بُعد
+                    من خلال Zoom.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FAQ -->
+    <section id="faq">
+
+        <div class="section-heading">
+            <span>هل لديك سؤال؟</span>
+            <h2>الأسئلة الشائعة</h2>
+        </div>
+
+        <div class="faq-container">
+
+            <div class="faq-item">
+                <button type="button" class="faq-question">
+                    ما المراحل الدراسية المتاحة؟
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+                    <p>
+                        تتوفر الدراسة للمراحل الابتدائية والإعدادية والثانوية.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="faq-item">
+                <button type="button" class="faq-question">
+                    هل توجد حصص أونلاين؟
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+                    <p>
+                        نعم، توجد إمكانية الدراسة أونلاين من خلال Zoom.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="faq-item">
+                <button type="button" class="faq-question">
+                    كيف يمكنني حجز حصة؟
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+                    <p>
+                        يمكنك ملء نموذج الحجز الموجود على الموقع
+                        وإرسال الطلب عبر واتساب.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="faq-item">
+                <button type="button" class="faq-question">
+                    هل توجد تدريبات واختبارات؟
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+                    <p>
+                        يتم تقديم تدريبات واختبارات لمساعدة الطلاب
+                        على قياس مستوى فهمهم.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section id="reviews">
+
+        <div class="section-heading">
+            <span>تجاربكم تهمنا</span>
+            <h2>آراء الطلاب وأولياء الأمور</h2>
+        </div>
+
+        <div class="reviews-container">
+
+            <div class="review-card">
+                <h3>آراء طلابنا</h3>
+                <p>
+                    سيتم إضافة آراء الطلاب وتجاربهم الحقيقية هنا.
+                </p>
+            </div>
+
+            <div class="review-card">
+                <h3>آراء أولياء الأمور</h3>
+                <p>
+                    سيتم إضافة آراء أولياء الأمور بعد الحصول على موافقتهم.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section id="contact">
+
+        <div class="section-heading">
+            <span>نحن هنا لمساعدتك</span>
+            <h2>تواصل معنا</h2>
+        </div>
+
+        <p>المنوفية - مصر</p>
+
+        <p>
+            الهاتف:
+            <a href="tel:01286402354">01286402354</a>
+        </p>
+
+        <p>
+            واتساب:
+            <a href="https://wa.me/201128521094" target="_blank" rel="noopener noreferrer">
+                تواصل عبر واتساب
+            </a>
+        </p>
+
+        <p>
+            البريد الإلكتروني:
+            <a href="mailto:ahmed.abd.el.aziz.educ@gmail.com">
+                إرسال بريد إلكتروني
+            </a>
+        </p>
+
+        <a href="https://wa.me/201128521094" class="btn contact-btn">
+            ابدأ التواصل الآن
+        </a>
+
+    </section>
+
+
+    <footer>
+        <p>Made by Arwa Ahmed Al-Shoqery</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
